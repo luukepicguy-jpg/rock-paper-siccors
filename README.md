@@ -11,12 +11,15 @@ javac --version
 ##### IMPORTANT!
 I tested the project in this specific JDK version:
 openjdk 21.0.13.1
+
 I have not confirmed if this version is needed.
 
 - Download the project
+
 Click on the green Code button then click: "Download .zip"
 After installing Extract the .zip by: right click -> extract
 - Run the program
+
 Since i have not compiled this project myself you will have to do it yourself:
 ```bash
 #first of all you need to compile it
